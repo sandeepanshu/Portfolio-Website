@@ -39,7 +39,7 @@ const isDark = () =>
   root.dataset.theme ? root.dataset.theme === "dark" : system.matches;
 // The button names the theme you will switch to.
 const label = () => {
-  theme.textContent = isDark() ? "☀ Light" : "☾ Dark";
+  theme.innerHTML = `<span aria-hidden="true">${isDark() ? "☀" : "☾"}</span><span class="tl">${isDark() ? "Light" : "Dark"}</span>`;
   theme.setAttribute("aria-label", `Switch to ${isDark() ? "light" : "dark"} theme`);
 };
 theme.addEventListener("click", () => {
@@ -51,3 +51,21 @@ theme.addEventListener("click", () => {
 });
 system.addEventListener("change", label);
 label();
+
+// Highlight the menu link for the section being read.
+const links = [...document.querySelectorAll(".menu a")];
+const spy = () => {
+  const atEnd = innerHeight + scrollY >= root.scrollHeight - 4;
+  let current = null;
+  links.forEach((link) => {
+    const top = document.querySelector(link.hash).getBoundingClientRect().top;
+    if (top <= innerHeight * 0.4) current = link;
+  });
+  if (atEnd) current = links[links.length - 1];
+  links.forEach((link) =>
+    link === current ? link.setAttribute("aria-current", "true") : link.removeAttribute("aria-current")
+  );
+};
+addEventListener("scroll", spy, { passive: true });
+addEventListener("resize", spy);
+spy();

@@ -27,9 +27,12 @@
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header class="bar wrap">
-<a class="me" href="#top"><img src="photo.jpg" alt="" width="40" height="40">Sandeep Sharma</a>
-<nav><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a><button id="theme" type="button" >◐ Theme</button></nav>
+<header class="top">
+<div class="wrap bar">
+<a class="me" href="#top"><img src="photo.jpg" alt="" width="44" height="44"><span><strong>Sandeep Sharma</strong><small>Full Stack AI Engineer</small></span></a>
+<nav class="menu" aria-label="Main"><a href="#work">MyOrderBot</a><a href="#experience">Experience</a><a href="#tools">Tools</a><a href="#contact">Contact</a></nav>
+<div class="side"><button id="theme" type="button">◐ Theme</button><a class="cv" href="resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a></div>
+</div>
 </header>
 <main id="main">
 <section class="hero wrap">
@@ -55,59 +58,78 @@
 
 <section id="work" class="band">
 <div class="wrap">
+<div class="split">
 <h2>MyOrderBot</h2>
 <p class="lead">Distributors get orders as Hindi voice notes, photos of handwritten lists and typed messages. MyOrderBot turns them into structured orders for TallyPrime.</p>
+</div>
 <figure class="shot"><a href="myorderbot-demo.jpg" target="_blank" rel="noopener"><img src="myorderbot-demo.jpg" alt="MyOrderBot review queue showing Hindi orders matched to catalog items, with Approve buttons" width="1470" height="696" loading="lazy"></a><figcaption>The review queue in the live demo, with sample orders. Tally posting is simulated there. Tap the image to enlarge.</figcaption></figure>
+<div class="detail">
 <figure class="shot match"><a href="myorderbot-match.jpg" target="_blank" rel="noopener"><img src="myorderbot-match.jpg" alt="Order detail showing each spoken item, the matched Tally item, quantity, match status and score; one line is marked Review" width="760" height="420" loading="lazy"></a><figcaption>Every line gets a match score. “बड़ा वाला बिस्किट” (the big biscuit) is marked Review for a person to check. Tap the image to enlarge.</figcaption></figure>
-<ol class="flow">
-<li><h3>Web app</h3><p>React front end for working with orders.</p></li>
-<li><h3>API and queue</h3><p>NestJS with MongoDB and BullMQ.</p></li>
-<li><h3>AI service</h3><p>FastAPI with Groq for speech-to-text and LLM extraction.</p></li>
-<li><h3>Tally connector</h3><p>Connects the orders to TallyPrime.</p></li>
-</ol>
-<p class="ship">A pnpm and Turborepo monorepo, deployed to DigitalOcean through GitHub Actions and GHCR.</p>
+<div>
 <h3 class="why">Decisions behind it</h3>
 <ul class="decisions">
 <li><strong>A person approves every order.</strong> Mixing up “2 peti” and “2 pcs” is a costly mistake, so nothing reaches Tally without staff approval.</li>
 <li><strong>Tally stays off the internet.</strong> A small connector on the distributor's PC only makes outbound calls, and keeps waiting orders on disk.</li>
 <li><strong>Retried messages are expected.</strong> The WhatsApp message ID works as the idempotency key.</li>
 </ul>
+</div>
+</div>
+<ol class="flow">
+<li><h3>Web app</h3><p>React front end for working with orders.</p></li>
+<li><h3>API and queue</h3><p>NestJS with MongoDB and BullMQ.</p></li>
+<li><h3>AI service</h3><p>FastAPI with Groq for speech-to-text and LLM extraction.</p></li>
+<li><h3>Tally connector</h3><p>Connects the orders to TallyPrime.</p></li>
+</ol>
+<div class="ship-row">
+<p class="ship">A pnpm and Turborepo monorepo, deployed to DigitalOcean through GitHub Actions and GHCR.</p>
 <div class="actions"><a class="btn sun" href="https://myorderbot.co.in/demo" target="_blank" rel="noopener noreferrer">Try the live demo</a><a class="btn line" href="https://myorderbot.co.in" target="_blank" rel="noopener noreferrer">Open MyOrderBot</a></div>
+</div>
 </div>
 </section>
 
 <section id="experience" class="wrap block">
 <h2>Experience</h2>
 <ol class="jobs">
-<li><p class="when">Apr 2026 – Present</p><div><h3>Software Engineer</h3><p class="co">Deskotel Solutions (CallerDesk)</p><ul><li>Built the Lead page, both UI and API, as my own module.</li><li>Built a WhatsApp support chat.</li><li>Worked on the Dialer module: Preview, Progressive and Predictive modes, call summaries, contact list and API integration.</li></ul></div></li>
-<li><p class="when">Aug 2024 – Jul 2025</p><div><h3>Full Stack Developer</h3><p class="co">Datronix Digital</p><ul><li>Built features on the MERN stack.</li><li>Helped add OpenAI API features such as a customer support chatbot.</li></ul></div></li>
-<li><p class="when">Dec 2021 – Nov 2023</p><div><h3>Software Engineer</h3><p class="co">LTIMindtree</p><ul><li>Worked on insurance (BFSI) web applications with React, Redux and REST APIs, for a large client with 500K+ users.</li><li>Helped move 15+ legacy jQuery modules to React and Redux.</li></ul></div></li>
+<li><div><h3>Software Engineer</h3><p class="co">Deskotel Solutions (CallerDesk)</p><p class="when">Apr 2026 – Present</p></div><ul><li>Built the Lead page, both UI and API, as my own module.</li><li>Built a WhatsApp support chat.</li><li>Worked on the Dialer module: Preview, Progressive and Predictive modes, call summaries, contact list and API integration.</li></ul></li>
+<li><div><h3>Full Stack Developer</h3><p class="co">Datronix Digital</p><p class="when">Aug 2024 – Jul 2025</p></div><ul><li>Built features on the MERN stack.</li><li>Helped add OpenAI API features such as a customer support chatbot.</li></ul></li>
+<li><div><h3>Software Engineer</h3><p class="co">LTIMindtree</p><p class="when">Dec 2021 – Nov 2023</p></div><ul><li>Worked on insurance (BFSI) web applications with React, Redux and REST APIs, for a large client with 500K+ users.</li><li>Helped move 15+ legacy jQuery modules to React and Redux.</li></ul></li>
 </ol>
 <p class="edu">B.Tech in Computer Science, Gaya College of Engineering (AKU Patna), 2017–2021</p>
 </section>
 
-<section class="wrap block">
+<section id="tools" class="wrap block">
 <h2>Tools I work with</h2>
 <dl class="stack">
+<div class="ai"><dt>AI</dt><dd><span>LLM APIs</span><span>RAG</span><span>LangChain</span><span>LangGraph</span><span>Python</span><span>FastAPI</span></dd></div>
 <div><dt>Front end</dt><dd><span>React</span><span>Next.js</span><span>Redux</span><span>TypeScript</span></dd></div>
 <div><dt>Back end</dt><dd><span>Node.js</span><span>NestJS</span><span>Express</span><span>GraphQL</span></dd></div>
-<div><dt>AI</dt><dd><span>LLM APIs</span><span>RAG</span><span>LangChain</span><span>LangGraph</span><span>Python</span><span>FastAPI</span></dd></div>
 <div><dt>Data</dt><dd><span>MongoDB</span><span>PostgreSQL</span><span>MySQL</span><span>Redis</span></dd></div>
 <div><dt>Cloud</dt><dd><span>AWS</span><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span></dd></div>
 </dl>
 </section>
 
 <section id="contact" class="band">
-<div class="wrap">
+<div class="wrap contact">
+<div>
 <h2>Hiring for a full stack or AI role?</h2>
 <p class="lead">Send me the job description. I'd be glad to talk.</p>
+</div>
+<div class="reach">
 <div class="actions"><a class="btn sun" href="mailto:sandeepks9199@gmail.com">Email me</a><button class="btn line" id="copy" type="button">Copy email address</button></div>
 <p class="mail">sandeepks9199@gmail.com</p>
-<p class="links"><a class="" href="https://github.com/sandeepanshu" target="_blank" rel="noopener noreferrer">GitHub</a><a class="" href="https://www.linkedin.com/in/sandeepanshu/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="" href="https://x.com/Sandeep_anshu_" target="_blank" rel="noopener noreferrer">X</a></p>
+</div>
 </div>
 </section>
 </main>
-<footer class="wrap">© 2026 Sandeep Kumar Sharma</footer>
+<footer>
+<div class="wrap">
+<div class="foot-main">
+<div><p class="foot-name">Sandeep Kumar Sharma</p><p>Full Stack AI Engineer in Noida, India (UTC+5:30)</p></div>
+<nav aria-label="Footer"><a href="mailto:sandeepks9199@gmail.com">Email</a><a href="https://github.com/sandeepanshu" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/sandeepanshu/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://x.com/Sandeep_anshu_" target="_blank" rel="noopener noreferrer">X</a><a href="resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a></nav>
+</div>
+<div class="foot-end"><p>© 2026 Sandeep Kumar Sharma</p><a href="#top">Back to top</a></div>
+</div>
+</footer>
 <script src="script.js"></script>
 </body>
 </html>
