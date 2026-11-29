@@ -1,341 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Sandeep Sharma — Full-Stack Software Engineer specializing in frontend and backend web development."
-    />
-    <meta name="theme-color" content="#0a0a0a" />
-    <meta property="og:title" content="Sandeep Sharma | Full-Stack Developer" />
-    <meta
-      property="og:description"
-      content="Portfolio of Sandeep Sharma — Full-Stack Software Engineer."
-    />
-    <meta property="og:image" content="photo.jpg" />
-    <meta property="og:type" content="website" />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23111'/%3E%3Ctext x='50' y='68' font-size='60' font-family='Arial, sans-serif' font-weight='700' fill='%23289e9e' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E"
-    />
-    <title>Sandeep Sharma | Full-Stack Developer</title>
-    <link
-      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header class="header" id="header">
-      <a href="#home" class="logo">SANDEEP</a>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandeep Kumar Sharma, Full Stack AI Engineer</title>
+<meta name="description" content="4+ years in React and Node.js. Builder of MyOrderBot, which turns distributors' orders into Tally entries.">
+<link rel="canonical" href="https://portfolio-website-five-eta-74.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://portfolio-website-five-eta-74.vercel.app/">
+<meta property="og:title" content="Sandeep Kumar Sharma, Full Stack AI Engineer">
+<meta property="og:description" content="4+ years in React and Node.js. Builder of MyOrderBot, which turns distributors' orders into Tally entries.">
+<meta property="og:image" content="https://portfolio-website-five-eta-74.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://portfolio-website-five-eta-74.vercel.app/og.png">
+<meta name="twitter:title" content="Sandeep Kumar Sharma, Full Stack AI Engineer">
+<meta name="twitter:creator" content="@Sandeep_anshu_">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23ffc43d'%3ESS%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sandeep Kumar Sharma","jobTitle":"Full Stack AI Engineer","url":"https://portfolio-website-five-eta-74.vercel.app/","sameAs":["https://www.linkedin.com/in/sandeepanshu/","https://github.com/sandeepanshu","https://x.com/Sandeep_anshu_"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar wrap">
+<a class="me" href="#top"><img src="photo.jpg" alt="" width="40" height="40">Sandeep Sharma</a>
+<nav><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a><button id="theme" type="button" aria-label="Switch colour theme">◐ Theme</button></nav>
+</header>
+<main id="main">
+<section class="hero wrap">
+<div>
+<h1>I build full-stack products that put AI to real work.</h1>
+<p class="lead">I'm a full stack engineer with 4+ years in React and Node.js across BFSI and SaaS. My own product, MyOrderBot, turns the way distributors really take orders into entries for Tally.</p>
+<p class="where">Based in Noida, India (UTC+5:30)</p>
+<div class="actions"><a class="btn" href="mailto:sandeepks9199@gmail.com">Email me</a><a class="btn ghost" href="resume.pdf" target="_blank" rel="noopener noreferrer">View résumé</a></div>
+<p class="links"><a class="" href="https://github.com/sandeepanshu" target="_blank" rel="noopener noreferrer">GitHub</a><a class="" href="https://www.linkedin.com/in/sandeepanshu/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="" href="https://x.com/Sandeep_anshu_" target="_blank" rel="noopener noreferrer">X</a></p>
+</div>
+<div class="demo" aria-label="How MyOrderBot works, with sample data">
+<div class="tabs" role="group" aria-label="Choose how the order arrives">
+<button aria-pressed="true" data-k="voice">Voice note</button><button aria-pressed="false" data-k="photo">Photo</button><button aria-pressed="false" data-k="text">Typed</button>
+</div>
+<div class="input" id="input" aria-live="polite"><p>“Bhaiya, paanch carton biscuit aur do peti tel bhej dena.”</p></div>
+<p class="gloss" id="gloss">In English: “Please send five cartons of biscuits and two crates of oil.”</p>
+<p class="step">becomes a structured order</p>
+<table><thead><tr><th>Item</th><th>Qty</th><th>Unit</th></tr></thead><tbody><tr><td>Biscuit</td><td>5</td><td>Carton</td></tr><tr><td>Oil</td><td>2</td><td>Peti</td></tr></tbody></table>
+<p class="out">Waiting for staff approval</p>
+<p class="note">Illustration with sample data</p>
+</div>
+</section>
 
-      <div class="bx bx-menu" id="menu-icon"></div>
+<section id="work" class="band">
+<div class="wrap">
+<h2>MyOrderBot</h2>
+<p class="lead">Distributors get orders as Hindi voice notes, photos of handwritten lists and typed messages. MyOrderBot turns them into structured orders for TallyPrime.</p>
+<figure class="shot"><a href="myorderbot-demo.jpg" target="_blank" rel="noopener"><img src="myorderbot-demo.jpg" alt="MyOrderBot review queue showing Hindi orders matched to catalog items, with Approve buttons" width="1470" height="692" loading="lazy"></a><figcaption>The review queue in the live demo, with sample orders. Tally posting is simulated there. Tap the image to enlarge.</figcaption></figure>
+<figure class="shot match"><a href="myorderbot-match.jpg" target="_blank" rel="noopener"><img src="myorderbot-match.jpg" alt="Order detail showing each spoken item, the matched Tally item, quantity, match status and score; one line is marked Review" width="760" height="420" loading="lazy"></a><figcaption>Every line gets a match score. “बड़ा वाला बिस्किट” (the big biscuit) is marked Review for a person to check. Tap the image to enlarge.</figcaption></figure>
+<ol class="flow">
+<li><h3>Web app</h3><p>React front end for working with orders.</p></li>
+<li><h3>API and queue</h3><p>NestJS with MongoDB and BullMQ.</p></li>
+<li><h3>AI service</h3><p>FastAPI with Groq for speech-to-text and LLM extraction.</p></li>
+<li><h3>Tally connector</h3><p>Connects the orders to TallyPrime.</p></li>
+</ol>
+<p class="ship">A pnpm and Turborepo monorepo, deployed to DigitalOcean through GitHub Actions and GHCR.</p>
+<h3 class="why">Decisions behind it</h3>
+<ul class="decisions">
+<li><strong>A person approves every order.</strong> Mixing up “2 peti” and “2 pcs” is a costly mistake, so nothing reaches Tally without staff approval.</li>
+<li><strong>Tally stays off the internet.</strong> A small connector on the distributor's PC only makes outbound calls, and keeps waiting orders on disk.</li>
+<li><strong>Retried messages are expected.</strong> The WhatsApp message ID works as the idempotency key.</li>
+</ul>
+<div class="actions"><a class="btn sun" href="https://myorderbot.co.in/demo" target="_blank" rel="noopener noreferrer">Try the live demo</a><a class="btn line" href="https://myorderbot.co.in" target="_blank" rel="noopener noreferrer">Open MyOrderBot</a></div>
+</div>
+</section>
 
-      <nav class="navbar" id="navbar">
-        <a href="#home" style="--i: 1" class="active">Home</a>
-        <a href="#about" style="--i: 2">About</a>
-        <a href="#skills" style="--i: 3">Skills</a>
-        <a href="#ai-ml" style="--i: 4">AI/ML</a>
-        <a href="#projects" style="--i: 5">Projects</a>
-        <a href="#contact" style="--i: 6">Contact</a>
-      </nav>
-    </header>
+<section id="experience" class="wrap block">
+<h2>Experience</h2>
+<ol class="jobs">
+<li><p class="when">Apr 2026 – Present</p><div><h3>Software Engineer</h3><p class="co">Deskotel Solutions (CallerDesk)</p><ul><li>Built the Lead page, both UI and API, as my own module.</li><li>Built a WhatsApp support chat.</li><li>Worked on the Dialer module: Preview, Progressive and Predictive modes, call summaries, contact list and API integration.</li></ul></div></li>
+<li><p class="when">Aug 2024 – Jul 2025</p><div><h3>Full Stack Developer</h3><p class="co">Datronix Digital</p><ul><li>Built features on the MERN stack.</li><li>Helped add OpenAI API features such as a customer support chatbot.</li></ul></div></li>
+<li><p class="when">Dec 2021 – Nov 2023</p><div><h3>Software Engineer</h3><p class="co">LTIMindtree</p><ul><li>Worked on insurance (BFSI) web applications with React, Redux and REST APIs, for a large client with 500K+ users.</li><li>Helped move 15+ legacy jQuery modules to React and Redux.</li></ul></div></li>
+</ol>
+<p class="edu">B.Tech in Computer Science, Gaya College of Engineering (AKU Patna), 2017–2021</p>
+</section>
 
-    <section class="home" id="home">
-      <div class="home-content">
-        <h3>Hello, It's me</h3>
-        <h1>Sandeep Sharma</h1>
-        <h3>And I'm a <span class="multiple-text"></span></h3>
-        <p>
-          I'm a software engineer with 4+ years of hands-on experience
-          building web applications end-to-end — from crafting responsive,
-          user-friendly interfaces to designing reliable backend services and,
-          increasingly, intelligent features powered by LLMs, RAG pipelines,
-          and agentic frameworks like LangChain and LangGraph. I enjoy working
-          across the whole stack and thrive in dynamic, collaborative teams
-          that care about shipping quality software.
-        </p>
+<section class="wrap block">
+<h2>Tools I work with</h2>
+<dl class="stack">
+<div><dt>Front end</dt><dd><span>React</span><span>Next.js</span><span>Redux</span><span>TypeScript</span></dd></div>
+<div><dt>Back end</dt><dd><span>Node.js</span><span>NestJS</span><span>Express</span><span>GraphQL</span></dd></div>
+<div><dt>AI</dt><dd><span>LLM APIs</span><span>RAG</span><span>LangChain</span><span>LangGraph</span><span>Python</span><span>FastAPI</span></dd></div>
+<div><dt>Data</dt><dd><span>MongoDB</span><span>PostgreSQL</span><span>MySQL</span><span>Redis</span></dd></div>
+<div><dt>Cloud</dt><dd><span>AWS</span><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span></dd></div>
+</dl>
+</section>
 
-        <div class="social-media">
-          <a
-            href="https://www.linkedin.com/in/sandeepanshu/"
-            style="--i: 10"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-            ><i class="bx bxl-linkedin"></i
-          ></a>
-          <a
-            href="https://twitter.com/Sandeep_anshu_"
-            style="--i: 8"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Twitter"
-            ><i class="bx bxl-twitter"></i
-          ></a>
-          <a
-            href="https://www.instagram.com/sandeep_anshu_/"
-            style="--i: 9"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Instagram"
-            ><i class="bx bxl-instagram-alt"></i
-          ></a>
-          <a
-            href="https://www.facebook.com/profile.php?id=100009039946893"
-            style="--i: 7"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Facebook"
-          >
-            <i class="bx bxl-facebook"></i
-          ></a>
-        </div>
-
-        <a
-          href="https://drive.google.com/file/d/178R-DBqFSnM9_SC2s0vgIfEY-tnFsvps/view?usp=drive_link"
-          class="btn"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Download resume</a
-        >
-      </div>
-
-      <div class="home-img">
-        <img src="photo.jpg" alt="Sandeep Sharma" />
-      </div>
-    </section>
-
-    <section class="about" id="about">
-      <h2 class="heading">About <span>Me</span></h2>
-
-      <div class="about-img">
-        <img src="photo.jpg" alt="Sandeep Sharma" />
-      </div>
-
-      <div class="about-content">
-        <h3>Full-Stack Software Engineer</h3>
-        <p>
-          I'm a software engineer with 4+ years of hands-on experience
-          building web applications end-to-end — from crafting responsive,
-          user-friendly interfaces to designing reliable backend services.
-          I enjoy working across the whole stack and thrive in dynamic,
-          collaborative teams that care about shipping quality software.
-        </p>
-
-        <div class="about-info">
-          <div class="info-box">
-            <h4>4+ Years</h4>
-            <span>Experience</span>
-          </div>
-          <div class="info-box">
-            <h4>Full-Stack &amp; AI/ML</h4>
-            <span>Focus</span>
-          </div>
-        </div>
-
-        <a
-          href="https://drive.google.com/file/d/178R-DBqFSnM9_SC2s0vgIfEY-tnFsvps/view?usp=drive_link"
-          class="btn"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Download resume</a
-        >
-      </div>
-    </section>
-
-    <section class="skills" id="skills">
-      <h2 class="heading">My <span>Skills</span></h2>
-
-      <div class="skills-container">
-        <div class="skill-box">
-          <i class="bx bxl-html5"></i>
-          <h4>HTML</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bxl-css3"></i>
-          <h4>CSS</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bxl-javascript"></i>
-          <h4>JavaScript</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bxl-react"></i>
-          <h4>React</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bxl-nodejs"></i>
-          <h4>Node.js</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-server"></i>
-          <h4>Express</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-data"></i>
-          <h4>MongoDB</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-data"></i>
-          <h4>SQL</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-globe"></i>
-          <h4>REST APIs</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bxl-git"></i>
-          <h4>Git</h4>
-        </div>
-      </div>
-    </section>
-
-    <section class="ai-ml" id="ai-ml">
-      <h2 class="heading">AI <span>&amp; Machine Learning</span></h2>
-
-      <div class="skills-container">
-        <div class="skill-box">
-          <i class="bx bxl-python"></i>
-          <h4>Python</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-network-chart"></i>
-          <h4>TensorFlow</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-chip"></i>
-          <h4>PyTorch</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-bot"></i>
-          <h4>OpenAI / LLM APIs</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-link"></i>
-          <h4>LangChain</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-sitemap"></i>
-          <h4>LangGraph</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-search-alt"></i>
-          <h4>RAG</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-table"></i>
-          <h4>Pandas</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-calculator"></i>
-          <h4>NumPy</h4>
-        </div>
-        <div class="skill-box">
-          <i class="bx bx-line-chart"></i>
-          <h4>Scikit-learn</h4>
-        </div>
-      </div>
-    </section>
-
-    <section class="projects" id="projects">
-      <h2 class="heading">My <span>Projects</span></h2>
-
-      <div class="projects-container">
-        <div class="project-box">
-          <i class="bx bx-code-alt"></i>
-          <h4>Portfolio Website</h4>
-          <p>
-            This personal portfolio site, built from scratch with HTML, CSS
-            and JavaScript to showcase my work and skills.
-          </p>
-        </div>
-
-        <!-- Add your next project here: copy the .project-box block above
-             and fill in the title, description and a link to the repo/live site. -->
-        <div class="project-box project-box-empty">
-          <i class="bx bx-plus-circle"></i>
-          <h4>More Coming Soon</h4>
-          <p>New projects are on the way — check back soon.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-      <h2 class="heading">Contact <span>Me</span></h2>
-
-      <form
-        action="https://formspree.io/f/YOUR_FORM_ID"
-        method="POST"
-        class="contact-form"
-      >
-        <div class="input-box">
-          <input type="text" name="name" placeholder="Full Name" required />
-          <input type="email" name="email" placeholder="Email" required />
-        </div>
-        <div class="input-box">
-          <input type="tel" name="phone" placeholder="Phone Number" />
-          <input type="text" name="subject" placeholder="Subject" />
-        </div>
-        <textarea
-          name="message"
-          cols="30"
-          rows="10"
-          placeholder="Your Message"
-          required
-        ></textarea>
-        <button type="submit" class="btn">Send Message</button>
-      </form>
-
-      <div class="social-media contact-social">
-        <a
-          href="https://www.linkedin.com/in/sandeepanshu/"
-          style="--i: 1"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="LinkedIn"
-          ><i class="bx bxl-linkedin"></i
-        ></a>
-        <a
-          href="https://twitter.com/Sandeep_anshu_"
-          style="--i: 2"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Twitter"
-          ><i class="bx bxl-twitter"></i
-        ></a>
-        <a
-          href="https://www.instagram.com/sandeep_anshu_/"
-          style="--i: 3"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Instagram"
-          ><i class="bx bxl-instagram-alt"></i
-        ></a>
-        <a
-          href="https://www.facebook.com/profile.php?id=100009039946893"
-          style="--i: 4"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Facebook"
-        >
-          <i class="bx bxl-facebook"></i
-        ></a>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <p>&copy; <span id="year"></span> Sandeep Sharma. All rights reserved.</p>
-    </footer>
-
-    <a href="#home" class="top-btn" id="top-btn" aria-label="Back to top"
-      ><i class="bx bx-up-arrow-alt"></i
-    ></a>
-
-    <script src="script.js"></script>
-  </body>
+<section id="contact" class="band">
+<div class="wrap">
+<h2>Hiring for a full stack or AI role?</h2>
+<p class="lead">Send me the job description. I'd be glad to talk.</p>
+<div class="actions"><a class="btn sun" href="mailto:sandeepks9199@gmail.com">Email me</a><button class="btn line" id="copy" type="button">Copy email address</button></div>
+<p class="mail">sandeepks9199@gmail.com</p>
+<p class="links"><a class="" href="https://github.com/sandeepanshu" target="_blank" rel="noopener noreferrer">GitHub</a><a class="" href="https://www.linkedin.com/in/sandeepanshu/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="" href="https://x.com/Sandeep_anshu_" target="_blank" rel="noopener noreferrer">X</a></p>
+</div>
+</section>
+</main>
+<footer class="wrap">© 2026 Sandeep Kumar Sharma</footer>
+<script src="script.js"></script>
+</body>
 </html>
- 
